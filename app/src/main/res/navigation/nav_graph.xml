@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/instructionsFragment">
+
+    <fragment
+        android:id="@+id/instructionsFragment"
+        android:name="com.example.anxietydetectionppg.ui.InstructionsFragment"
+        android:label="Instructions"
+        tools:layout="@layout/fragment_instructions">
+
+        <action
+            android:id="@+id/action_instructionsFragment_to_cameraFragment"
+            app:destination="@id/cameraFragment" />
+
+        <!-- ADD THIS: Action to video upload -->
+        <action
+            android:id="@+id/action_instructionsFragment_to_videoUploadFragment"
+            app:destination="@id/videoUploadFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/cameraFragment"
+        android:name="com.example.anxietydetectionppg.ui.CameraFragment"
+        android:label="Camera"
+        tools:layout="@layout/fragment_camera">
+
+        <action
+            android:id="@+id/action_cameraFragment_to_resultFragment"
+            app:destination="@id/resultFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/resultFragment"
+        android:name="com.example.anxietydetectionppg.ui.ResultFragment"
+        android:label="Results"
+        tools:layout="@layout/fragment_result" />
+
+    <!-- ADD THIS: Video upload fragment -->
+    <fragment
+        android:id="@+id/videoUploadFragment"
+        android:name="com.example.anxietydetectionppg.ui.VideoUploadFragment"
+        android:label="Upload Video"
+        tools:layout="@layout/fragment_video_upload">
+
+        <action
+            android:id="@+id/action_videoUploadFragment_to_resultFragment"
+            app:destination="@id/resultFragment" />
+    </fragment>
+
+</navigation>

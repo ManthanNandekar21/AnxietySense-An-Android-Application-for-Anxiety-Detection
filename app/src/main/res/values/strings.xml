@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">AnxietySense</string>
+
+    <!-- Instructions -->
+    <string name="instructions_title">How to Measure</string>
+    <string name="instructions_text">1. Place finger gently on rear camera\n2. Cover both camera lens AND flash\n3. Keep still for 30 seconds\n4. Flash will turn on automatically\n5. Avoid bright ambient light</string>
+
+    <!-- Camera screen -->
+    <string name="camera_ready">Ready to measure</string>
+    <string name="camera_measuring">Measuring... %1$ds</string>
+    <string name="camera_processing">Processing signal...</string>
+    <string name="camera_poor_signal">Poor signal quality. Try again.</string>
+
+    <string name="btn_video_upload">Upload Pre-recorded Video</string>
+    <string name="select_video">Select Video</string>
+    <string name="process_video">Process Video</string>
+    <string name="back_to_live">Back to Live Detection</string>
+    <string name="video_instructions">Upload a 30+ second video of your finger covering the camera and flash</string>
+    <string name="no_video_selected">No video selected</string>
+    <string name="video_selected">Video selected: %s</string>
+
+    <!-- Results -->
+    <string name="result_bpm">Heart Rate: %1$.0f BPM</string>
+    <string name="result_rmssd">RMSSD: %1$.0f ms</string>
+    <string name="result_sdnn">SDNN: %1$.3f s</string>
+    <string name="result_lf_hf">LF/HF Ratio: %1$.2f</string>
+    <string name="result_status">Status: %1$s</string>
+
+    <!-- Status messages -->
+    <string name="status_relaxed">Relaxed</string>
+    <string name="status_mild_stress">Mild Stress</string>
+    <string name="status_high_anxiety">High Anxiety Risk</string>
+
+    <!-- Buttons -->
+    <string name="btn_start">Start Measurement</string>
+    <string name="btn_retry">Try Again</string>
+    <string name="btn_finish">Finish</string>
+    <string name="btn_share">Share</string>
+
+    <!-- Warnings -->
+    <string name="warning_poor_contact">Poor finger contact detected</string>
+    <string name="warning_motion">Excessive motion detected</string>
+    <string name="warning_saturation">Brightness saturation detected</string>
+
+    <!-- Disclaimer -->
+    <string name="disclaimer">This app is for informational purposes only. Not a medical device.</string>
+</resources>
